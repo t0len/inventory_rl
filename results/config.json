@@ -1,0 +1,68 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "final_eval_episodes": 200,
+  "final_eval_seed": 10000,
+  "curve_eval_seed": 20000,
+  "tuning_seed": 30000,
+  "tuning_episodes": 60,
+  "env": {
+    "horizon": 91,
+    "lead_time": 2,
+    "capacity": 80,
+    "max_order": 40,
+    "order_step": 4,
+    "base_demand": 10.0,
+    "weekly_pattern": [
+      0.6,
+      0.7,
+      0.8,
+      1.0,
+      1.2,
+      1.5,
+      1.2
+    ],
+    "price": 5.0,
+    "unit_cost": 2.0,
+    "fixed_cost": 10.0,
+    "holding_cost": 0.25,
+    "stockout_penalty": 2.0,
+    "init_inventory_max": 40
+  },
+  "dqn": {
+    "total_steps": 150000,
+    "gamma": 0.99,
+    "lr": 0.0005,
+    "batch_size": 128,
+    "buffer_size": 100000,
+    "learning_starts": 2000,
+    "train_freq": 1,
+    "target_update": 1000,
+    "eps_start": 1.0,
+    "eps_end": 0.02,
+    "eps_fraction": 0.4,
+    "hidden": 128,
+    "reward_scale": 0.01,
+    "double_dqn": true,
+    "grad_clip": 10.0,
+    "eval_every": 5000,
+    "eval_episodes": 50
+  },
+  "ql": {
+    "episodes": 4000,
+    "gamma": 0.99,
+    "alpha": 0.1,
+    "eps_start": 1.0,
+    "eps_end": 0.02,
+    "eps_fraction": 0.6,
+    "ip_bin": 4,
+    "ip_max": 120,
+    "eval_every_episodes": 55,
+    "eval_episodes": 50
+  }
+}

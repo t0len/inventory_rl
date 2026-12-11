@@ -1,0 +1,108 @@
+Tuning (s,S) baseline on tuning episodes ...
+  best (s,S) = (32, 60)
+Tuning seasonal (s,S) baseline ...
+  best seasonal: z = 0.25, extra_days = 3
+Baselines done in 79s
+Training DQN and Q-learning on seeds [0, 1, 2, 3, 4] with 5 workers ...
+  [DQN seed 0] step   30000 eps 0.51 eval profit   1677.0
+  [DQN seed 2] step   30000 eps 0.51 eval profit   1751.5
+  [DQN seed 1] step   30000 eps 0.51 eval profit   1688.2
+  [DQN seed 4] step   30000 eps 0.51 eval profit   1834.7
+  [DQN seed 3] step   30000 eps 0.51 eval profit   1728.3
+  [DQN seed 0] step   60000 eps 0.02 eval profit   1772.0
+  [DQN seed 2] step   60000 eps 0.02 eval profit   1862.7
+  [DQN seed 1] step   60000 eps 0.02 eval profit   1876.7
+  [DQN seed 3] step   60000 eps 0.02 eval profit   1628.2
+  [DQN seed 4] step   60000 eps 0.02 eval profit   1831.5
+  [DQN seed 0] step   90000 eps 0.02 eval profit   1887.0
+  [DQN seed 1] step   90000 eps 0.02 eval profit   1868.3
+  [DQN seed 2] step   90000 eps 0.02 eval profit   1876.3
+  [DQN seed 4] step   90000 eps 0.02 eval profit   1864.5
+  [DQN seed 3] step   90000 eps 0.02 eval profit   1819.7
+  [DQN seed 0] step  120000 eps 0.02 eval profit   1687.1
+  [DQN seed 1] step  120000 eps 0.02 eval profit   1784.1
+  [DQN seed 2] step  120000 eps 0.02 eval profit   1810.5
+  [DQN seed 4] step  120000 eps 0.02 eval profit   1934.8
+  [DQN seed 3] step  120000 eps 0.02 eval profit   1873.9
+  [DQN seed 0] step  150000 eps 0.02 eval profit   1831.2
+  [QL seed 0] ep   550 steps   50050 eps 0.78 eval profit    382.7
+  [DQN seed 1] step  150000 eps 0.02 eval profit   1878.4
+  [DQN seed 2] step  150000 eps 0.02 eval profit   1711.0
+  [QL seed 0] ep  1100 steps  100100 eps 0.55 eval profit    438.2
+  [QL seed 1] ep   550 steps   50050 eps 0.78 eval profit    325.0
+  [QL seed 2] ep   550 steps   50050 eps 0.78 eval profit   -290.2
+  [QL seed 0] ep  1650 steps  150150 eps 0.33 eval profit   1144.6
+  [DQN seed 4] step  150000 eps 0.02 eval profit   1895.8
+  [QL seed 1] ep  1100 steps  100100 eps 0.55 eval profit    483.9
+  [QL seed 2] ep  1100 steps  100100 eps 0.55 eval profit    583.7
+  [QL seed 0] ep  2200 steps  200200 eps 0.10 eval profit   1144.6
+  [DQN seed 3] step  150000 eps 0.02 eval profit   1900.2
+  [QL seed 1] ep  1650 steps  150150 eps 0.33 eval profit   1362.8
+  [QL seed 4] ep   550 steps   50050 eps 0.78 eval profit    205.0
+  [QL seed 2] ep  1650 steps  150150 eps 0.33 eval profit   1299.2
+  [QL seed 0] ep  2750 steps  250250 eps 0.02 eval profit   1144.6
+  [QL seed 3] ep   550 steps   50050 eps 0.78 eval profit   -106.0
+  [QL seed 4] ep  1100 steps  100100 eps 0.55 eval profit    709.6
+  [QL seed 1] ep  2200 steps  200200 eps 0.10 eval profit   1414.1
+  [QL seed 2] ep  2200 steps  200200 eps 0.10 eval profit   1321.3
+  [QL seed 0] ep  3300 steps  300300 eps 0.02 eval profit   1144.6
+  [QL seed 3] ep  1100 steps  100100 eps 0.55 eval profit    721.3
+  [QL seed 1] ep  2750 steps  250250 eps 0.02 eval profit   1414.1
+  [QL seed 4] ep  1650 steps  150150 eps 0.33 eval profit   1247.5
+  [QL seed 2] ep  2750 steps  250250 eps 0.02 eval profit   1321.3
+  [QL seed 0] ep  3850 steps  350350 eps 0.02 eval profit   1144.6
+  [QL seed 3] ep  1650 steps  150150 eps 0.33 eval profit   1243.9
+  [QL seed 1] ep  3300 steps  300300 eps 0.02 eval profit   1414.1
+  [QL seed 4] ep  2200 steps  200200 eps 0.10 eval profit   1247.5
+  [QL seed 2] ep  3300 steps  300300 eps 0.02 eval profit   1321.3
+  [QL seed 3] ep  2200 steps  200200 eps 0.10 eval profit   1274.7
+  [QL seed 1] ep  3850 steps  350350 eps 0.02 eval profit   1414.1
+  [QL seed 4] ep  2750 steps  250250 eps 0.02 eval profit   1247.5
+  [QL seed 2] ep  3850 steps  350350 eps 0.02 eval profit   1321.3
+  [QL seed 3] ep  2750 steps  250250 eps 0.02 eval profit   1274.7
+  [QL seed 4] ep  3300 steps  300300 eps 0.02 eval profit   1247.5
+seed 0 done: DQN 871s, Q-learning 44s
+  [QL seed 3] ep  3300 steps  300300 eps 0.02 eval profit   1274.7
+  [QL seed 4] ep  3850 steps  350350 eps 0.02 eval profit   1247.5
+seed 1 done: DQN 878s, Q-learning 45s
+seed 2 done: DQN 879s, Q-learning 46s
+  [QL seed 3] ep  3850 steps  350350 eps 0.02 eval profit   1274.7
+seed 4 done: DQN 890s, Q-learning 43s
+seed 3 done: DQN 897s, Q-learning 39s
+
+=== Test results (mean over seeds; std across seeds) ===
+            method  profit_mean  profit_std_seeds  profit_ci95_episodes  fill_rate  avg_stock  n_orders
+            Random    -1391.260            14.607                20.179      0.992     63.113    82.501
+             (s,S)     1814.502             0.000                14.221      0.962     19.296    27.020
+    Seasonal (s,S)     1918.566             0.000                13.456      0.980     18.493    26.525
+               DQN     1921.689             3.311                 6.250      0.978     17.359    28.483
+DQN (last iterate)     1842.276            76.080                 7.877      0.981     20.274    30.265
+        Q-learning     1275.585            87.709                 9.998      0.925     29.577    38.395
+
+=== Per-seed results ===
+            method  seed   profit  fill_rate  avg_stock  n_orders
+               DQN     0 1924.839      0.981     17.642    28.675
+               DQN     1 1916.392      0.980     18.554    26.810
+               DQN     2 1923.862      0.976     16.093    30.260
+               DQN     3 1920.915      0.984     19.123    26.815
+               DQN     4 1922.438      0.970     15.384    29.855
+DQN (last iterate)     0 1828.622      0.988     23.587    26.795
+DQN (last iterate)     1 1868.229      0.977     14.222    40.855
+DQN (last iterate)     2 1716.575      0.994     29.323    26.395
+DQN (last iterate)     3 1904.541      0.983     19.651    26.500
+DQN (last iterate)     4 1893.415      0.962     14.586    30.780
+        Q-learning     0 1152.128      0.826     18.589    33.230
+        Q-learning     1 1390.529      0.971     32.908    39.380
+        Q-learning     2 1317.522      0.974     36.527    38.775
+        Q-learning     3 1258.690      0.950     33.213    42.300
+        Q-learning     4 1259.056      0.905     26.648    38.290
+
+=== Paired tests on identical test episodes ===
+              comparison  mean_diff    ci95  win_rate   t_stat  p_value
+            DQN - Random  3312.9493 22.0187      1.00 294.9035     0.00
+             DQN - (s,S)   107.1868  8.7743      0.97  23.9433     0.00
+    DQN - Seasonal (s,S)     3.1230  4.9753      0.55   1.2303     0.22
+DQN - DQN (last iterate)    79.4128  3.2438      1.00  47.9835     0.00
+        DQN - Q-learning   646.1042  7.9009      1.00 160.2804     0.00
+
+Total time 1031s. Results in results/, models in models/

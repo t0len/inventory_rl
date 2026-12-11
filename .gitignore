@@ -1,0 +1,11 @@
+# report is submitted separately
+report/
+
+# Python
+__pycache__/
+*.pyc
+
+# outputs of the quick smoke test
+results_quick/
+models_quick/
+figures_quick/
